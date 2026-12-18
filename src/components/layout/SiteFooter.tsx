@@ -25,7 +25,7 @@ export default function SiteFooter() {
           <span className="brand-copy">
             <strong>SAHIL</strong>
             <span>MULTIMEDIA</span>
-            <small>Crafting the web, owning the scroll</small>
+            <small>We Make Your Business Go Digital</small>
           </span>
         </Link>
         <p>Digital ideas, made real.</p>
