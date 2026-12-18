@@ -6,10 +6,10 @@ import Link from "next/link";
 import { useState } from "react";
 
 const navigation = [
-  { label: "Services", href: "#services" },
-  { label: "About", href: "#about" },
-  { label: "Projects", href: "#projects" },
-  { label: "Contact", href: "#contact" },
+  { label: "Services", href: "/services" },
+  { label: "About", href: "/about" },
+  { label: "Projects", href: "/projects" },
+  { label: "Contact", href: "/contact" },
 ];
 
 export default function Navbar() {
@@ -22,15 +22,20 @@ export default function Navbar() {
   return (
     <header className="site-header" id="top">
       <div className="header-inner">
-        <Link className="wordmark" href="#top" onClick={closeMenu} aria-label="Sahil Multimedia home">
+        <Link className="wordmark" href="/" onClick={closeMenu} aria-label="Sahil Multimedia home">
           <Image
-            src="/images/sahil-multimedia-tagline-logo.png"
+            src="/images/sahil-multimedia-tab.gif"
             alt=""
-            width={72}
-            height={72}
+            width={64}
+            height={58}
             className="brand-logo"
             unoptimized
           />
+          <span className="brand-copy">
+            <strong>Sahil</strong>
+            <span>MULTIMEDIA</span>
+            <small>Crafting the web, owning the scroll</small>
+          </span>
         </Link>
 
         <button
@@ -54,7 +59,7 @@ export default function Navbar() {
               {item.label}
             </Link>
           ))}
-          <Link className="nav-join" href="#contact" onClick={closeMenu}>
+          <Link className="nav-join" href="/contact" onClick={closeMenu}>
             Get in touch <ArrowUpRight size={14} strokeWidth={1.7} aria-hidden="true" />
           </Link>
         </nav>
