@@ -1,7 +1,7 @@
 import type { Metadata } from "next";
 import Image from "next/image";
 import Link from "next/link";
-import { ArrowRight, ArrowUpRight } from "lucide-react";
+import { ArrowDown, ArrowRight, ArrowUpRight } from "lucide-react";
 
 export const metadata: Metadata = {
   title: "Sahil Multimedia — Digital solutions that move you forward",
@@ -68,6 +68,9 @@ export default function Home() {
             <span>Digital solutions for business</span>
             <span className="edition-year">Mumbai · Thane · India</span>
           </div>
+          <Link className="hero-scroll-link" href="#home-services">
+            Discover what we do <ArrowDown size={14} aria-hidden="true" />
+          </Link>
         </div>
         <div className="hero-visual" aria-label="Sahil Multimedia brand">
           <div className="hero-visual-panel">
@@ -116,7 +119,7 @@ export default function Home() {
         </div>
       </div>
 
-      <section className="home-services section-pad page-gutter">
+      <section className="home-services section-pad page-gutter" id="home-services">
         <div className="section-topline">
           <div className="section-heading">
             <p className="eyebrow">What we do</p>
@@ -189,11 +192,16 @@ export default function Home() {
         </div>
         <div className="client-grid">
           {clients.map((client, index) => (
-            <div className="client-name" key={client}>
+            <Link
+              className="client-name"
+              href="/projects"
+              key={client}
+              aria-label={`View projects including ${client}`}
+            >
               <span className="client-index">0{index + 1}</span>
               <span>{client}</span>
               <ArrowUpRight size={15} aria-hidden="true" />
-            </div>
+            </Link>
           ))}
         </div>
       </section>

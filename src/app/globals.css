@@ -184,12 +184,10 @@ button {
   height: 42px;
   align-items: center;
   justify-content: center;
-  border: 1px solid var(--color-purple);
-  border-radius: 999px;
-  background: var(--color-purple);
-  color: white;
+  border: 1px solid var(--color-border);
   border-radius: 50%;
   background: white;
+  color: var(--color-purple);
   cursor: pointer;
 }
 
@@ -2580,5 +2578,212 @@ button {
   to {
     opacity: 1;
     transform: translateY(0);
+  }
+}
+
+.hero {
+  grid-template-columns: minmax(0, 0.96fr) minmax(0, 1.04fr);
+  gap: clamp(18px, 2.4vw, 36px);
+}
+
+.hero-copy {
+  position: relative;
+  display: flex;
+  min-height: 500px;
+  flex-direction: column;
+  align-items: flex-start;
+  justify-content: center;
+  overflow: hidden;
+  padding: clamp(28px, 4vw, 58px);
+  border: 1px solid rgb(74 22 143 / 10%);
+  border-radius: 24px;
+  background:
+    radial-gradient(ellipse at 2% 2%, rgb(255 255 255 / 90%), transparent 48%),
+    linear-gradient(145deg, #f3edfb, #fff8f4);
+}
+
+.hero-copy::after {
+  position: absolute;
+  right: -112px;
+  bottom: -180px;
+  width: 290px;
+  height: 290px;
+  border: 1px solid rgb(74 22 143 / 12%);
+  border-radius: 50%;
+  box-shadow: 0 0 0 28px rgb(74 22 143 / 3%), 0 0 0 58px rgb(241 90 36 / 3%);
+  content: "";
+  pointer-events: none;
+}
+
+.hero-copy > * {
+  position: relative;
+  z-index: 1;
+}
+
+.hero h1 {
+  font-size: clamp(48px, 5.2vw, 76px);
+  line-height: 1.02;
+}
+
+.hero-intro {
+  max-width: 430px;
+}
+
+.hero-edition {
+  margin-top: 40px;
+}
+
+.hero-scroll-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  margin-top: 24px;
+  color: var(--color-purple);
+  font-size: 11px;
+  font-weight: 650;
+  transition: color 180ms ease, gap 180ms ease;
+}
+
+.hero-scroll-link:hover {
+  gap: 13px;
+  color: var(--color-orange);
+}
+
+.hero-scroll-link svg {
+  animation: scroll-nudge 1.8s ease-in-out infinite;
+}
+
+.hero-visual-panel {
+  transition: transform 350ms cubic-bezier(0.2, 0.75, 0.25, 1), box-shadow 350ms ease;
+}
+
+.hero-visual:hover .hero-visual-panel {
+  transform: translateY(-5px);
+  box-shadow: 0 32px 80px rgb(53 28 81 / 15%);
+}
+
+.hero-brand-art {
+  transition: transform 600ms cubic-bezier(0.2, 0.75, 0.25, 1);
+}
+
+.hero-visual:hover .hero-brand-art {
+  transform: scale(1.045);
+}
+
+.home-service-card,
+.client-name {
+  position: relative;
+  overflow: hidden;
+}
+
+.home-service-card {
+  transition:
+    background-color 240ms ease,
+    box-shadow 240ms ease,
+    transform 240ms cubic-bezier(0.2, 0.75, 0.25, 1),
+    border-color 240ms ease;
+}
+
+.home-service-card:hover,
+.home-service-card:focus-visible {
+  border-color: rgb(74 22 143 / 30%);
+  background: linear-gradient(145deg, white, #f4edfb);
+  box-shadow: 0 18px 38px rgb(53 28 81 / 10%);
+  transform: translateY(-6px);
+}
+
+.home-card-link svg {
+  transition: transform 180ms ease;
+}
+
+.home-service-card:hover .home-card-link svg,
+.home-service-card:focus-visible .home-card-link svg {
+  transform: translateX(4px);
+}
+
+.client-name {
+  border-radius: 0;
+  transition: background-color 180ms ease, color 180ms ease, padding 180ms ease;
+}
+
+.client-name:hover,
+.client-name:focus-visible {
+  padding-right: 14px;
+  padding-left: 24px;
+  background: var(--color-lavender);
+  color: var(--color-purple);
+}
+
+.client-name > svg {
+  transition: transform 180ms ease, color 180ms ease;
+}
+
+.client-name:hover > svg,
+.client-name:focus-visible > svg {
+  color: var(--color-orange);
+  transform: translate(2px, -2px);
+}
+
+.home-cta {
+  position: relative;
+  overflow: hidden;
+  transition: box-shadow 240ms ease, transform 240ms ease;
+}
+
+.home-cta:hover {
+  box-shadow: 0 22px 55px rgb(53 28 81 / 10%);
+  transform: translateY(-3px);
+}
+
+@keyframes scroll-nudge {
+  0%,
+  100% {
+    transform: translateY(-2px);
+  }
+
+  50% {
+    transform: translateY(3px);
+  }
+}
+
+@media (max-width: 980px) {
+  .hero {
+    grid-template-columns: 1fr 1fr;
+    gap: 22px;
+  }
+
+  .hero-copy {
+    min-height: 460px;
+    padding: 28px;
+  }
+
+  .hero h1 {
+    font-size: clamp(46px, 6vw, 64px);
+  }
+}
+
+@media (max-width: 760px) {
+  .hero {
+    grid-template-columns: 1fr;
+    gap: 24px;
+  }
+
+  .hero-copy {
+    min-height: auto;
+    padding: clamp(25px, 7vw, 40px);
+  }
+
+  .hero h1 {
+    font-size: clamp(54px, 12vw, 78px);
+  }
+
+  .hero-visual-panel {
+    min-height: 400px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .hero-scroll-link svg {
+    animation: none;
   }
 }
