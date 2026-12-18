@@ -23,7 +23,7 @@ export default function SiteFooter() {
             unoptimized
           />
           <span className="brand-copy">
-            <strong>Sahil</strong>
+            <strong>SAHIL</strong>
             <span>MULTIMEDIA</span>
             <small>Crafting the web, owning the scroll</small>
           </span>
@@ -41,7 +41,7 @@ export default function SiteFooter() {
         </Link>
       </div>
       <div className="footer-bottom">
-        <span>© 2026 Sahil Multimedia. All rights reserved.</span>
+        <span>© 2026 SAHIL Multimedia. All rights reserved.</span>
         <span>Made with care</span>
       </div>
     </footer>

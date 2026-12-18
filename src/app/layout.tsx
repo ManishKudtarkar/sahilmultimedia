@@ -10,9 +10,9 @@ const inter = Inter({
 });
 
 export const metadata: Metadata = {
-  title: "Sahil Multimedia — Web, Marketing & Software Solutions",
+  title: "SAHIL Multimedia — Web, Marketing & Software Solutions",
   description:
-    "Sahil Multimedia helps businesses grow with web development, digital marketing, business software, and certification consulting in Mumbai and Thane.",
+    "SAHIL Multimedia helps businesses grow with web development, digital marketing, business software, and certification consulting in Mumbai and Thane.",
   icons: {
     icon: [{ url: "/images/sahil-multimedia-tab.gif", type: "image/gif" }],
   },

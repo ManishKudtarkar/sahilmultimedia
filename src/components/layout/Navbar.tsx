@@ -22,7 +22,7 @@ export default function Navbar() {
   return (
     <header className="site-header" id="top">
       <div className="header-inner">
-        <Link className="wordmark" href="/" onClick={closeMenu} aria-label="Sahil Multimedia home">
+        <Link className="wordmark" href="/" onClick={closeMenu} aria-label="SAHIL Multimedia home">
           <Image
             src="/images/sahil-multimedia-tab.gif"
             alt=""
@@ -32,7 +32,7 @@ export default function Navbar() {
             unoptimized
           />
           <span className="brand-copy">
-            <strong>Sahil</strong>
+            <strong>SAHIL</strong>
             <span>MULTIMEDIA</span>
             <small>Crafting the web, owning the scroll</small>
           </span>

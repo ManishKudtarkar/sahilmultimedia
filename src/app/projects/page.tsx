@@ -3,9 +3,9 @@ import Link from "next/link";
 import { ArrowUpRight, BriefcaseBusiness } from "lucide-react";
 
 export const metadata: Metadata = {
-  title: "Projects | Sahil Multimedia",
+  title: "Projects | SAHIL Multimedia",
   description:
-    "A selection of businesses Sahil Multimedia has supported across industries.",
+    "A selection of businesses SAHIL Multimedia has supported across industries.",
 };
 
 const clients = [

@@ -4,7 +4,7 @@ import Link from "next/link";
 import { ArrowDown, ArrowRight, ArrowUpRight } from "lucide-react";
 
 export const metadata: Metadata = {
-  title: "Sahil Multimedia — Digital solutions that move you forward",
+  title: "SAHIL Multimedia — Digital solutions that move you forward",
   description:
     "Web development, digital marketing, business software, and certification consulting for growing businesses in Mumbai and Thane.",
 };
@@ -72,7 +72,7 @@ export default function Home() {
             Discover what we do <ArrowDown size={14} aria-hidden="true" />
           </Link>
         </div>
-        <div className="hero-visual" aria-label="Sahil Multimedia brand">
+        <div className="hero-visual" aria-label="SAHIL Multimedia brand">
           <div className="hero-visual-panel">
             <div className="hero-visual-top">
               <span>SAHIL MULTIMEDIA</span>
@@ -164,7 +164,7 @@ export default function Home() {
           </div>
         </div>
         <div className="about-copy">
-          <p className="eyebrow">About Sahil Multimedia</p>
+          <p className="eyebrow">About SAHIL Multimedia</p>
           <h2>Built around<br />your next <em>big idea.</em></h2>
           <p>
             We help businesses bring their ideas to life through web

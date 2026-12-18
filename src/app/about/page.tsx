@@ -4,9 +4,9 @@ import Link from "next/link";
 import { ArrowUpRight } from "lucide-react";
 
 export const metadata: Metadata = {
-  title: "About | Sahil Multimedia",
+  title: "About | SAHIL Multimedia",
   description:
-    "Meet Sahil Multimedia, a digital partner helping businesses grow through strategy, design, and technology.",
+    "Meet SAHIL Multimedia, a digital partner helping businesses grow through strategy, design, and technology.",
 };
 
 const principles = [
@@ -34,7 +34,7 @@ export default function AboutPage() {
   return (
     <main className="inner-page">
       <section className="inner-hero page-gutter">
-        <p className="eyebrow">About Sahil Multimedia</p>
+        <p className="eyebrow">About SAHIL Multimedia</p>
         <h1>A thoughtful partner for your next <em>big idea.</em></h1>
         <p className="inner-lead">
           We bring strategy, design, and technology together to help businesses

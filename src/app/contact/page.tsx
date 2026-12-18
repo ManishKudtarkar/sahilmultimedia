@@ -3,9 +3,9 @@ import Link from "next/link";
 import { ArrowUpRight, Mail, MapPin, Phone } from "lucide-react";
 
 export const metadata: Metadata = {
-  title: "Contact | Sahil Multimedia",
+  title: "Contact | SAHIL Multimedia",
   description:
-    "Contact Sahil Multimedia to discuss web development, digital marketing, business software, or consulting.",
+    "Contact SAHIL Multimedia to discuss web development, digital marketing, business software, or consulting.",
 };
 
 export default function ContactPage() {

@@ -9,9 +9,9 @@ import {
 } from "lucide-react";
 
 export const metadata: Metadata = {
-  title: "Services | Sahil Multimedia",
+  title: "Services | SAHIL Multimedia",
   description:
-    "Explore web development, digital marketing, business software, and certification consulting from Sahil Multimedia.",
+    "Explore web development, digital marketing, business software, and certification consulting from SAHIL Multimedia.",
 };
 
 const services = [
