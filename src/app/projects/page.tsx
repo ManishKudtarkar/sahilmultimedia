@@ -1,6 +1,6 @@
 import type { Metadata } from "next";
-import Link from "next/link";
 import { ArrowUpRight, BriefcaseBusiness } from "lucide-react";
+import PaperPlaneButton from "../../components/ui/PaperPlaneButton";
 
 export const metadata: Metadata = {
   title: "Projects | SAHIL Multimedia",
@@ -67,9 +67,9 @@ export default function ProjectsPage() {
           <p className="eyebrow">Your project could be next</p>
           <h2>Let&apos;s create something useful.</h2>
         </div>
-        <Link className="button button-dark" href="/contact">
+        <PaperPlaneButton className="button button-dark" href="/contact" sentLabel="Sent">
           Start a conversation <ArrowUpRight size={16} aria-hidden="true" />
-        </Link>
+        </PaperPlaneButton>
       </section>
     </main>
   );

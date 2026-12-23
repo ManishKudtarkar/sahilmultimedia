@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 import Link from "next/link";
+import PaperPlaneButton from "../../components/ui/PaperPlaneButton";
 import {
   ArrowUpRight,
   BadgeCheck,
@@ -84,9 +85,9 @@ export default function ServicesPage() {
           <p className="eyebrow">Your next move starts here</p>
           <h2>Tell us what you&apos;re working on.</h2>
         </div>
-        <Link className="button button-dark" href="/contact">
+        <PaperPlaneButton className="button button-dark" href="/contact" sentLabel="Sent">
           Let&apos;s talk <ArrowUpRight size={16} aria-hidden="true" />
-        </Link>
+        </PaperPlaneButton>
       </section>
     </main>
   );

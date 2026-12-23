@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import Image from "next/image";
 import Link from "next/link";
 import { ArrowUpRight } from "lucide-react";
+import PaperPlaneButton from "../../components/ui/PaperPlaneButton";
 
 export const metadata: Metadata = {
   title: "About | SAHIL Multimedia",
@@ -47,11 +48,10 @@ export default function AboutPage() {
           <div className="about-visual-card">
             <span className="about-visual-mark" aria-hidden="true">
               <Image
-                src="/images/sahil-multimedia-tab.gif"
+                src="/images/sahil-logo-icon.png"
                 alt=""
-                width={112}
-                height={100}
-                unoptimized
+                width={92}
+                height={76}
               />
             </span>
             <span className="eyebrow">A thoughtful digital partner</span>
@@ -98,9 +98,9 @@ export default function AboutPage() {
           <p className="eyebrow">Let&apos;s make progress</p>
           <h2>Have an idea you&apos;re ready to move on?</h2>
         </div>
-        <Link className="button button-dark" href="/contact">
+        <PaperPlaneButton className="button button-dark" href="/contact" sentLabel="Sent">
           Get in touch <ArrowUpRight size={16} aria-hidden="true" />
-        </Link>
+        </PaperPlaneButton>
       </section>
     </main>
   );

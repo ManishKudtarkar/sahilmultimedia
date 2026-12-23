@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import { ArrowUpRight, Mail, MapPin, Phone } from "lucide-react";
+import PaperPlaneButton from "../../components/ui/PaperPlaneButton";
 
 export const metadata: Metadata = {
   title: "Contact | SAHIL Multimedia",
@@ -28,9 +29,13 @@ export default function ContactPage() {
             Share a little about your project or the challenge you&apos;re
             looking to solve, and our team will be in touch.
           </p>
-          <a className="button button-dark" href="mailto:sales@sahilmultimedia.com">
+          <PaperPlaneButton
+            className="button button-dark"
+            href="mailto:sales@sahilmultimedia.com"
+            sentLabel="Sent"
+          >
             Email our team <ArrowUpRight size={16} aria-hidden="true" />
-          </a>
+          </PaperPlaneButton>
         </div>
         <div className="office-list">
           <article className="office-card contact-detail-card">
