@@ -132,7 +132,6 @@ export default async function ServiceDetailPage({
               <span className="service-hero-icon" aria-hidden="true">
                 <HeroIcon size={24} strokeWidth={1.7} />
               </span>
-              <span className="service-hero-number">{service.number} / 04</span>
             </div>
             <p className="service-hero-card-title">{service.title}</p>
             <p className="service-hero-card-tags">{service.tags}</p>
@@ -184,9 +183,8 @@ export default async function ServiceDetailPage({
         </div>
 
         <div className="service-deliverables-grid">
-          {service.deliverables.map((item, index) => (
+          {service.deliverables.map((item) => (
             <article className="service-deliverable-card" key={item.title}>
-              <span className="service-number">0{index + 1}</span>
               <h3>{item.title}</h3>
               <p>{item.description}</p>
             </article>
@@ -204,8 +202,8 @@ export default async function ServiceDetailPage({
 
         <div className="service-process-grid">
           {service.process.map((step) => (
-            <article className="service-process-card" key={step.number}>
-              <span className="service-process-number">{step.number}</span>
+            <article className="service-process-card" key={step.title}>
+              <span className="service-process-dot" aria-hidden="true" />
               <h3>{step.title}</h3>
               <p>{step.description}</p>
             </article>
@@ -276,7 +274,6 @@ export default async function ServiceDetailPage({
                   <span className="service-icon" aria-hidden="true">
                     <Icon size={18} strokeWidth={1.65} />
                   </span>
-                  <span className="service-number">{other.number}</span>
                 </div>
                 <h3>{other.title}</h3>
                 <p>{other.summary}</p>

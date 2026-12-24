@@ -52,7 +52,6 @@ export default function ServicesPage() {
                   <span className="service-icon" aria-hidden="true">
                     <Icon size={20} strokeWidth={1.6} />
                   </span>
-                  <span className="service-number">{service.number}</span>
                 </div>
                 <h2>{service.title}</h2>
                 <p>{service.summary}</p>

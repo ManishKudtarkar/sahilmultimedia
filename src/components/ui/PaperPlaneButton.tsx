@@ -16,6 +16,7 @@ export interface PaperPlaneButtonProps {
   disabled?: boolean;
   sentLabel?: string;
   onClick?: (event: MouseEvent<HTMLElement>) => void;
+  shouldAnimate?: () => boolean;
   ariaLabel?: string;
   tone?: "purple" | "light";
 }
@@ -66,6 +67,7 @@ export default function PaperPlaneButton({
   disabled = false,
   sentLabel = "Sent",
   onClick,
+  shouldAnimate,
   ariaLabel,
   tone = "purple",
 }: PaperPlaneButtonProps) {
@@ -124,6 +126,10 @@ export default function PaperPlaneButton({
 
     if (event.defaultPrevented || phase !== "idle") {
       event.preventDefault();
+      return;
+    }
+
+    if (shouldAnimate && !shouldAnimate()) {
       return;
     }
 

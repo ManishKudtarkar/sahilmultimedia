@@ -32,7 +32,6 @@ export interface ServiceDeliverable {
 }
 
 export interface ServiceStep {
-  number: string;
   title: string;
   description: string;
 }
@@ -44,7 +43,6 @@ export interface ServiceFaq {
 
 export interface ServiceItem {
   slug: string;
-  number: string;
   icon: ServiceIconName;
   title: string;
   homeTitle: string;
@@ -80,7 +78,6 @@ export interface ServiceItem {
 export const services: ServiceItem[] = [
   {
     slug: "web-development",
-    number: "01",
     icon: "Code2",
     title: "Web development",
     homeTitle: "Web design & development",
@@ -89,7 +86,7 @@ export const services: ServiceItem[] = [
       "Thoughtful, user-friendly websites and ecommerce experiences, designed to work beautifully across devices.",
     detail:
       "From a clear first impression to a straightforward customer journey, we create digital experiences that support the way your business works.",
-    eyebrow: "Service 01 · Web development",
+    eyebrow: "Web development",
     heroHeading: "Websites built to earn trust and win",
     heroHighlight: "enquiries.",
     heroLead:
@@ -165,25 +162,21 @@ export const services: ServiceItem[] = [
     processTitle: "How we take your website live.",
     process: [
       {
-        number: "01",
         title: "Understand your goals",
         description:
           "We learn about your business, audience, services, and what action you want visitors to take.",
       },
       {
-        number: "02",
         title: "Structure & design",
         description:
           "We map your sitemap, page hierarchy, and visual design so the message feels crisp and easy to follow.",
       },
       {
-        number: "03",
         title: "Develop & test",
         description:
           "We build cleanly for speed, responsiveness, accessibility, forms, and search readiness across browsers.",
       },
       {
-        number: "04",
         title: "Launch & support",
         description:
           "We handle deployment checks, walk your team through updates, and stay available as your needs evolve.",
@@ -225,7 +218,6 @@ export const services: ServiceItem[] = [
   },
   {
     slug: "digital-marketing",
-    number: "02",
     icon: "Search",
     title: "SEO & digital marketing",
     homeTitle: "Digital marketing",
@@ -234,7 +226,7 @@ export const services: ServiceItem[] = [
       "Search engine optimisation and digital campaigns that help more of the right people find your business.",
     detail:
       "Build lasting visibility with practical search strategy, useful content, and campaigns aligned with your business goals.",
-    eyebrow: "Service 02 · Digital marketing",
+    eyebrow: "Digital marketing",
     heroHeading: "Get found by customers actively looking for",
     heroHighlight: "you.",
     heroLead:
@@ -310,25 +302,21 @@ export const services: ServiceItem[] = [
     processTitle: "How we build steady digital growth.",
     process: [
       {
-        number: "01",
         title: "Audit & benchmark",
         description:
           "We review your current website, search visibility, competitors, and audience search behaviour.",
       },
       {
-        number: "02",
         title: "Prioritise the plan",
         description:
           "We pick the highest-impact keywords, channels, and content topics aligned with your commercial goals.",
       },
       {
-        number: "03",
         title: "Execute consistently",
         description:
           "We optimize pages, publish content, and run campaigns with clear messaging and strong calls to action.",
       },
       {
-        number: "04",
         title: "Review & refine",
         description:
           "We track enquiries and traffic patterns, keeping what performs and adjusting what can improve.",
@@ -370,7 +358,6 @@ export const services: ServiceItem[] = [
   },
   {
     slug: "business-software",
-    number: "03",
     icon: "Database",
     title: "Business software",
     homeTitle: "Business software",
@@ -379,7 +366,7 @@ export const services: ServiceItem[] = [
       "Practical database, accounting, inventory, and human resource software for day-to-day operations.",
     detail:
       "Make everyday work easier with fit-for-purpose tools that help your team manage information and keep operations moving.",
-    eyebrow: "Service 03 · Business software",
+    eyebrow: "Business software",
     heroHeading: "Software that simplifies everyday",
     heroHighlight: "operations.",
     heroLead:
@@ -455,25 +442,21 @@ export const services: ServiceItem[] = [
     processTitle: "How we implement business software smoothly.",
     process: [
       {
-        number: "01",
         title: "Map current workflows",
         description:
           "We listen to how your team actually works today and identify bottlenecks worth simplifying.",
       },
       {
-        number: "02",
         title: "Select & configure",
         description:
           "We recommend and set up the right modules, fields, roles, and reports for your operations.",
       },
       {
-        number: "03",
         title: "Migrate & train",
         description:
           "We help bring existing records across carefully and walk your staff through everyday usage.",
       },
       {
-        number: "04",
         title: "Support & scale",
         description:
           "We stay available for questions, adjustments, and new modules as your team grows.",
@@ -515,7 +498,6 @@ export const services: ServiceItem[] = [
   },
   {
     slug: "certification-consulting",
-    number: "04",
     icon: "BadgeCheck",
     title: "ISO & trademark consulting",
     homeTitle: "Certification consulting",
@@ -524,7 +506,7 @@ export const services: ServiceItem[] = [
       "Guidance for ISO and product certification, trademarks, copyrights, patents, and designs.",
     detail:
       "Get informed support through certification and intellectual-property processes, with clear next steps along the way.",
-    eyebrow: "Service 04 · Certification & IP consulting",
+    eyebrow: "Certification & IP consulting",
     heroHeading: "Clear guidance for compliance and brand",
     heroHighlight: "protection.",
     heroLead:
@@ -600,25 +582,21 @@ export const services: ServiceItem[] = [
     processTitle: "How we guide your certification journey.",
     process: [
       {
-        number: "01",
         title: "Initial review",
         description:
           "We discuss your business activities, target clients, and which certification or IP filing fits best.",
       },
       {
-        number: "02",
         title: "Document preparation",
         description:
           "We help organize the required records, forms, class details, and supporting evidence accurately.",
       },
       {
-        number: "03",
         title: "Submission & coordination",
         description:
           "We guide you through filing milestones, review stages, or audit readiness with clear timelines.",
       },
       {
-        number: "04",
         title: "Ongoing guidance",
         description:
           "We help you stay prepared for follow-up queries, renewals, or additional registrations as you grow.",

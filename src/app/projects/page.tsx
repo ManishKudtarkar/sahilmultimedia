@@ -37,9 +37,8 @@ export default function ProjectsPage() {
           </div>
         </div>
         <div className="client-grid">
-          {clients.map((client, index) => (
+          {clients.map((client) => (
             <div className="client-name" key={client}>
-              <span className="client-index">0{index + 1}</span>
               <span>{client}</span>
               <ArrowUpRight size={15} aria-hidden="true" />
             </div>

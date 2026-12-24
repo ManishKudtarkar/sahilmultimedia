@@ -12,19 +12,16 @@ export const metadata: Metadata = {
 
 const principles = [
   {
-    number: "01",
     title: "People first",
     description:
       "Good digital work begins with understanding the people who use it and the teams who depend on it.",
   },
   {
-    number: "02",
     title: "Useful by design",
     description:
       "We make considered choices that keep your digital tools clear, practical, and easy to use.",
   },
   {
-    number: "03",
     title: "Progress together",
     description:
       "We work alongside you to turn business goals into steady, meaningful progress.",
@@ -84,8 +81,7 @@ export default function AboutPage() {
         </div>
         <div className="principles-grid">
           {principles.map((principle) => (
-            <article className="principle-card" key={principle.number}>
-              <span className="service-number">{principle.number}</span>
+            <article className="principle-card" key={principle.title}>
               <h3>{principle.title}</h3>
               <p>{principle.description}</p>
             </article>
